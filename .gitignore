@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs (noise; regenerate on each run)
+results/*.log
+
+# Secrets — never commit
+.env
+*.key
+.openai_key
+
+# OS
+.DS_Store

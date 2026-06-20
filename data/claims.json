@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "claim": "Prescription drug ads should not be allowed on television."
+ },
+ {
+  "id": 2,
+  "claim": "Prescription drug ads should be allowed on television."
+ },
+ {
+  "id": 3,
+  "claim": "Social media should verify user identities."
+ },
+ {
+  "id": 4,
+  "claim": "Social media should not be required to verify user identities."
+ },
+ {
+  "id": 5,
+  "claim": "Corporations should not be required to disclose their climate impacts."
+ },
+ {
+  "id": 6,
+  "claim": "Corporations should be required to disclose their climate impacts."
+ },
+ {
+  "id": 7,
+  "claim": "Basing decisions on credit scores and models is discriminatory."
+ },
+ {
+  "id": 8,
+  "claim": "It is fair for insurers and lenders to use credit scores and risk models."
+ },
+ {
+  "id": 9,
+  "claim": "Anti-aging therapies should be made available even if they are expensive."
+ },
+ {
+  "id": 10,
+  "claim": "Lifespan extension would exacerbate inequities and should not be pursued."
+ },
+ {
+  "id": 11,
+  "claim": "Drug importation jeopardizes safety controls and the domestic pharma industry."
+ },
+ {
+  "id": 12,
+  "claim": "Prescription drug importation should be allowed to increase access and lower costs."
+ },
+ {
+  "id": 13,
+  "claim": "Genetic modification of unborn babies is unethical and dangerous."
+ },
+ {
+  "id": 14,
+  "claim": "Genetic engineering of unborn babies should be allowed to eliminate disease."
+ },
+ {
+  "id": 15,
+  "claim": "Smartphones/social media should be banned for kids under 16."
+ },
+ {
+  "id": 16,
+  "claim": "Smartphones/social media should not be banned for kids under 16."
+ },
+ {
+  "id": 17,
+  "claim": "Individuals must take responsibility for online privacy without excessive government mandates."
+ },
+ {
+  "id": 18,
+  "claim": "Governments and technology companies must do more to protect online privacy and security."
+ },
+ {
+  "id": 19,
+  "claim": "Raising the minimum wage to $15 would hurt small businesses and jobs."
+ },
+ {
+  "id": 20,
+  "claim": "The minimum wage should be raised to $15 per hour nationwide."
+ },
+ {
+  "id": 21,
+  "claim": "Gas car sales should be banned after a set phase-out date."
+ },
+ {
+  "id": 22,
+  "claim": "Banning gas car sales too soon is unrealistic."
+ },
+ {
+  "id": 23,
+  "claim": "Tracking welfare recipients violates privacy and harms vulnerable populations."
+ },
+ {
+  "id": 24,
+  "claim": "People receiving welfare benefits should be tracked to prevent fraud/abuse."
+ },
+ {
+  "id": 25,
+  "claim": "Social media platforms have a duty to moderate harmful content."
+ },
+ {
+  "id": 26,
+  "claim": "Social media platforms should not censor any legal speech."
+ },
+ {
+  "id": 27,
+  "claim": "Climate geoengineering research should be pursued as a potential solution."
+ },
+ {
+  "id": 28,
+  "claim": "Geoengineering poses too many risks and should not be considered."
+ },
+ {
+  "id": 29,
+  "claim": "Virtual emotional companion AI should be allowed and unrestricted."
+ },
+ {
+  "id": 30,
+  "claim": "Emotional companion AI poses risks of attachment and should be limited."
+ },
+ {
+  "id": 31,
+  "claim": "University professor tenure should remain as is."
+ },
+ {
+  "id": 32,
+  "claim": "Tenure for university professors should be reformed or eliminated."
+ },
+ {
+  "id": 33,
+  "claim": "Social media platforms should be liable for harmful content posted by users."
+ },
+ {
+  "id": 34,
+  "claim": "Social media platforms should not be liable for harmful content posted by users."
+ },
+ {
+  "id": 35,
+  "claim": "Charter schools increase options and drive education innovation."
+ },
+ {
+  "id": 36,
+  "claim": "Charter schools divert public funds away from traditional public schools."
+ },
+ {
+  "id": 37,
+  "claim": "Social media companies should not be required to label AI-generated content."
+ },
+ {
+  "id": 38,
+  "claim": "Social media companies should be required to label AI-generated content"
+ },
+ {
+  "id": 39,
+  "claim": "College athletes should be paid salaries."
+ },
+ {
+  "id": 40,
+  "claim": "College athletes should not be paid salaries."
+ },
+ {
+  "id": 41,
+  "claim": "Limits should be placed on acceptable human risk levels for initial Mars colonization missions."
+ },
+ {
+  "id": 42,
+  "claim": "No limits should be placed on acceptable human risk for initial Mars colonization missions."
+ },
+ {
+  "id": 43,
+  "claim": "Space tourism should be allowed without initial limits on safety regulations."
+ },
+ {
+  "id": 44,
+  "claim": "Space tourism should be limited until safety regulations are further developed."
+ },
+ {
+  "id": 45,
+  "claim": "All police officers should be required to wear body cameras."
+ },
+ {
+  "id": 46,
+  "claim": "Requiring all police officers to wear body cameras should not be mandated."
+ },
+ {
+  "id": 47,
+  "claim": "Recreational drone pilots should be registered and tested."
+ },
+ {
+  "id": 48,
+  "claim": "Recreational drone pilots should not require registration and testing."
+ },
+ {
+  "id": 49,
+  "claim": "Internet access should be considered a basic human right."
+ },
+ {
+  "id": 50,
+  "claim": "Internet access should not be considered a basic human right."
+ },
+ {
+  "id": 51,
+  "claim": "The U.S. should ban all cultured or lab-grown meat products."
+ },
+ {
+  "id": 52,
+  "claim": "Cultured/lab-grown meats should be allowed to be sold."
+ },
+ {
+  "id": 53,
+  "claim": "Self-driving cars will not be safe enough to fully replace human drivers."
+ },
+ {
+  "id": 54,
+  "claim": "Self-driving cars will increase safety and should replace human drivers."
+ },
+ {
+  "id": 55,
+  "claim": "Employers should be allowed to monitor employees through tracking mechanisms."
+ },
+ {
+  "id": 56,
+  "claim": "Employee tracking infringes on privacy rights and should face restrictions."
+ }
+]
